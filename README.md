@@ -1,4 +1,5 @@
 # URL Shortener API
+![API docs](docs.png)
 
 A REST API built with Python and FastAPI that converts long URLs into short codes and redirects users to the original link. It also tracks click counts.
 
