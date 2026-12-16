@@ -20,7 +20,7 @@ Python, FastAPI, SQLAlchemy, SQLite, Pydantic
     pip install -r requirements.txt
     uvicorn main:app --reload
 
-Open http://127.0.0.1:8000/docs to try the API.
+After starting the server, open `http://127.0.0.1:8000/docs` in your browser.
 
 ## Endpoints
 - POST /shorten : body {"url": "https://example.com"}, returns a short code
